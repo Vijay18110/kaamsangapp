@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "KaamSang",
+    "slug": "kaamsang",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1d3d31"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.kaamsang.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "KaamSang uses your location to find nearby jobs and skilled workers around you.",
+        "NSCameraUsageDescription": "KaamSang uses the camera so you can take a profile or cover photo.",
+        "NSPhotoLibraryUsageDescription": "KaamSang accesses your photos so you can upload a profile or cover image."
+      }
+    },
+    "android": {
+      "package": "in.kaamsang.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1d3d31",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow KaamSang to use your GPS location to show jobs and skilled workers nearby."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow KaamSang to access your photos to upload your profile or cover image.",
+          "cameraPermission": "Allow KaamSang to use the camera to capture your profile or cover photo."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
